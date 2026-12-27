@@ -1,2 +1,5 @@
-# codeaibc-asif-commander-marketing
-commander-marketing by Asif
+# commander-marketing
+
+Built by **Asif** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/asif/commander-marketing/
